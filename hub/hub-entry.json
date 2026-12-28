@@ -1,0 +1,99 @@
+{
+  "families": {
+    "id": "jt-60sa",
+    "code": null,
+    "name": "Superconducting tokamak",
+    "deviceName": "JT-60SA",
+    "topology": "spherical",
+    "group": "tokamak",
+    "field": "spherical",
+    "fieldTag": "Diverted tokamak",
+    "accent": "#ac92f4",
+    "keyFigure": [
+      "2.96 m",
+      "design major radius"
+    ],
+    "hero": "/heroes/hero-jt-60sa-cutaway.webp",
+    "heroSmall": "/heroes/hero-jt-60sa-cutaway-900.webp",
+    "heroThumb": "/heroes/hero-jt-60sa-cutaway-240.webp",
+    "heroAlt": "JT-60SA cutaway showing the violet plasma between the split D coils, the solenoid and the lower divertor",
+    "heroCaption": "JT-60SA · Superconducting tokamak",
+    "status": "Local",
+    "live": false,
+    "external": true,
+    "href": null,
+    "actionLabel": "Open 3D study",
+    "summary": "Japan and Europe study long pulses in Naka. Trace the ten vessel sections, compare 28 superconducting magnets and take a divertor cassette apart.",
+    "lawson": null,
+    "aspect": 2.5,
+    "shortName": "JT-60SA"
+  },
+  "devices": {
+    "id": "jt-60sa",
+    "name": "JT-60SA",
+    "kind": "Superconducting tokamak",
+    "topology": "spherical",
+    "sync": false,
+    "url": null,
+    "status": "local",
+    "description": "Japan and Europe study long pulses in Naka. Trace the ten vessel sections, compare 28 superconducting magnets and take a divertor cassette apart. Port hardware, panel spacing and the plasma profile are illustrative. Reference only.",
+    "repo": null,
+    "thumb": "/heroes/hero-jt-60sa-cutaway-900.webp",
+    "thumbLabel": "JT-60SA cutaway showing the violet plasma between the split D coils, the solenoid and the lower divertor",
+    "views": {
+      "cutaway": {
+        "src": "/heroes/hero-jt-60sa-cutaway.webp",
+        "label": "Cutaway",
+        "caption": "JT-60SA cutaway showing the violet plasma between the split D coils, the solenoid and the lower divertor",
+        "fit": "whole"
+      },
+      "exploded": {
+        "src": "/heroes/jt-60sa-exploded.webp",
+        "label": "Exploded",
+        "caption": "Vessel sectors, field coils and outer shell separated.",
+        "fit": "whole"
+      },
+      "detail": {
+        "src": "/heroes/jt-60sa-detail.webp",
+        "label": "Lower divertor",
+        "caption": "Cassette with carbon armour and copper alloy heat sinks.",
+        "fit": "whole"
+      }
+    },
+    "specs": [
+      [
+        "Design current",
+        "5.5 MA"
+      ],
+      [
+        "Major radius",
+        "2.96 m"
+      ],
+      [
+        "Toroidal field",
+        "2.25 T"
+      ],
+      [
+        "TF coils",
+        "18"
+      ]
+    ],
+    "links": []
+  },
+  "accent": "#ac92f4",
+  "keyFigure": [
+    "2.96 m",
+    "design major radius"
+  ],
+  "lawson": null,
+  "sources": {
+    "plasma": "https://www.jt60sa.org/wp/wp-content/uploads/2021/02/JT-60SA_Res_Plan-5.pdf",
+    "vessel": "https://www.qst.go.jp/site/jt60-english/6599.html",
+    "upgrade": "https://fusionforenergy.europa.eu/news/europe-and-japan-restart-jt-60sa"
+  },
+  "notes": {
+    "configuration": "March 2026 carbon wall with scenario 2 design targets.",
+    "topology": "The hub uses spherical for the tokamak family icon.",
+    "lawson": "No measured JT-60SA point in the comparison data."
+  }
+}
