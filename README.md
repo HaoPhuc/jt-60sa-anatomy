@@ -1,6 +1,13 @@
 # JT-60SA interactive anatomy
 
-Open [JT-60SA.html](JT-60SA.html) locally in a WebGL 2 browser. The file includes the viewer, fonts, model and records. The equivalent source entry is [index.html](index.html). External papers and optional camera or speech features may require network access or browser permissions.
+Build the page with Node 22 or later, then open `dist/JT-60SA.html` in a WebGL 2 browser. That one file includes the viewer, fonts, model and records. `dist/index.html` is the same page as separate files.
+
+```powershell
+npm ci
+npm run build
+```
+
+External papers and optional camera or speech features may require network access or browser permissions.
 
 **Reference only.** This is a study of the superconducting tokamak at Naka. The hardware reference is the [March 2026 upgrade](https://fusionforenergy.europa.eu/news/europe-and-japan-restart-jt-60sa). The plasma represents the full-current inductive design in [Research Plan Table 1-1, scenario 2](https://www.jt60sa.org/wp/wp-content/uploads/2021/02/JT-60SA_Res_Plan-5.pdf). The 5.5 MA figure is a target. Look under Plasma for the separate 2023 commissioning result.
 
@@ -35,20 +42,13 @@ The 14 component families contain 157 selectable pieces. Each has a named place 
 
 ## Reproduce the checks
 
-Use Node 22 or later and Chromium, Chrome or Edge. Run the suites one at a time from this folder. The PowerShell commands below create the offline file and test it over a local file URL.
+The checks need Node 22 or later and Chromium, Chrome or Edge. On Windows, `$env:CHECK_FLAGS = '--use-angle=d3d11'` makes them use the graphics card.
 
-```powershell
-New-Item -ItemType Directory -Force out
-node checks/frame.mjs --release
-node checks/check-data.mjs frame/data-kit.js data.js --cite-file index.html --release
-node checks/check.mjs . checks/smoke.json out/smoke
-node checks/check.mjs . checks/parity.json out/parity
-node checks/pack.mjs JT-60SA.html
-Copy-Item JT-60SA.html offline.html
-node checks/check.mjs . checks/offline.json out/offline
-node checks/gate/matrix.mjs --quick --states checks/states.json > out/gate.json
-node checks/check.mjs . out/gate.json out/gate
-node hub/render.mjs jt-60sa
-```
+| Command | Runs |
+| --- | --- |
+| `npm run check` | data, shared features, offline copy and smoke tests |
+| `npm run release` | the same with no draft value allowed, plus the full layout gate |
+| `npm run check -- parity` | one suite: `data`, `parity`, `offline`, `smoke` or `gate` |
+| `npx fusion-frame pictures jt-60sa` | the hub pictures; needs Python with Pillow |
 
-Omit `--quick` for the extended layout matrix. Hub preview rendering additionally needs Python with Pillow. The shared viewer files are sealed. Change the machine-specific files listed in [AGENTS.md](AGENTS.md) and regenerate the portable file after edits.
+Results go to `out/`. The viewer comes from [Fusion Anatomy frame](https://github.com/HaoPhuc/fusion-anatomy-frame) 2.0.0, pinned with its hash in `package-lock.json`. This repository holds only the files listed in [AGENTS.md](AGENTS.md).
