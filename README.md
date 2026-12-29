@@ -51,7 +51,7 @@ The checks need Node 22 or later and Chromium, Chrome or Edge. On Windows, `$env
 | `npm run check -- parity` | one suite: `data`, `parity`, `offline`, `smoke` or `gate` |
 | `npx fusion-frame pictures jt-60sa` | the hub pictures; needs Python with Pillow |
 
-Results go to `out/`. The viewer comes from [Fusion Anatomy frame](https://github.com/HaoPhuc/fusion-anatomy-frame) 2.0.0, pinned with its hash in `package-lock.json`. This repository holds only the files listed in [AGENTS.md](AGENTS.md).
+Results go to `out/`. The viewer comes from [Fusion Anatomy frame](https://github.com/HaoPhuc/fusion-anatomy-frame) 2.1.0, pinned with its hash in `package-lock.json`. This repository holds only the files listed in [AGENTS.md](AGENTS.md).
 
 <!-- fusion-anatomy-machines:start -->
 ## All Fusion Anatomy machines
